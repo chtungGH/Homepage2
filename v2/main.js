@@ -217,46 +217,52 @@ document.addEventListener('DOMContentLoaded', () => {
   });
   selectTile(0);
 
-  // 3. 口碑見證輪播 (Testimonial Carousel)
-  const testimonials = [
-    {
-      avatar: '林',
-      text: '「以前叫孩子背成語總是愁眉苦臉，用了『成語數位』之後，他反而會主動跟我分享成語背後的故事，最近寫作文時也真的用得出來！」',
-      author: '林媽媽 — 國小五年級家長'
-    },
-    {
-      avatar: '陳',
-      text: '「GEPT 初級的介面很清楚，聽力和閱讀練習都有即時講解，孩子每天花 15 分鐘自主練習，我下班只要看他的完成紀錄就好，親子關係輕鬆很多。」',
-      author: '陳爸爸 — 國中一年級家長'
-    },
-    {
-      avatar: '宥',
-      text: '「很喜歡裡面的九宮格與關卡設計，答錯不會只寫一個叉叉，而是會教我怎麼想，現在英文和國語的小考我都更有信心了！」',
-      author: '宥希同學 — 國小六年級學員'
-    }
-  ];
-
-  let quoteIdx = 0;
-  const qAvatar = document.getElementById('v2QuoteAvatar');
-  const qText = document.getElementById('v2QuoteText');
-  const qAuthor = document.getElementById('v2QuoteAuthor');
-
-  const renderQuote = () => {
-    const q = testimonials[quoteIdx];
-    if (qAvatar) qAvatar.textContent = q.avatar;
-    if (qText) qText.textContent = q.text;
-    if (qAuthor) qAuthor.textContent = q.author;
+  // 3. 有口皆碑 & 學員榮譽榜（雙活頁切換 + 圖片點擊放大）
+  const repTabs = document.querySelectorAll('.v2-rep-tab[data-rep-tab]');
+  const repPanels = {
+    feedback: document.getElementById('rep-panel-feedback'),
+    honor: document.getElementById('rep-panel-honor')
   };
 
-  document.getElementById('v2PrevQuote')?.addEventListener('click', () => {
-    quoteIdx = (quoteIdx - 1 + testimonials.length) % testimonials.length;
-    renderQuote();
+  repTabs.forEach((tab) => {
+    tab.addEventListener('click', () => {
+      const target = tab.dataset.repTab;
+      repTabs.forEach((t) => {
+        const isActive = t.dataset.repTab === target;
+        t.classList.toggle('active', isActive);
+        t.setAttribute('aria-selected', isActive ? 'true' : 'false');
+      });
+      Object.entries(repPanels).forEach(([key, panel]) => {
+        if (!panel) return;
+        const isMatch = key === target;
+        panel.classList.toggle('active', isMatch);
+        panel.hidden = !isMatch;
+      });
+    });
   });
 
-  document.getElementById('v2NextQuote')?.addEventListener('click', () => {
-    quoteIdx = (quoteIdx + 1) % testimonials.length;
-    renderQuote();
+  const lightbox = document.getElementById('v2Lightbox');
+  const lightboxImg = document.getElementById('v2LightboxImg');
+  const closeLightbox = () => {
+    if (!lightbox) return;
+    lightbox.hidden = true;
+    if (lightboxImg) lightboxImg.src = '';
+  };
+
+  document.querySelectorAll('.v2-rep-shot img, .v2-cert-frame img').forEach((img) => {
+    img.addEventListener('click', () => {
+      if (!lightbox || !lightboxImg) return;
+      lightboxImg.src = img.src;
+      lightboxImg.alt = img.alt || '放大檢視';
+      lightbox.hidden = false;
+    });
   });
 
-  renderQuote();
+  lightbox?.querySelector('.v2-lightbox-close')?.addEventListener('click', closeLightbox);
+  lightbox?.addEventListener('click', (e) => {
+    if (e.target === lightbox) closeLightbox();
+  });
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && lightbox && !lightbox.hidden) closeLightbox();
+  });
 });

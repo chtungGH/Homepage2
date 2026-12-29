@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@600;700;800;900&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=20261229i" />
+  <link rel="stylesheet" href="styles.css?v=20261229j" />
 </head>
 <body id="top">
 
@@ -250,167 +250,185 @@
     <section id="reputation" class="v2-section">
       <div class="container">
         <div class="v2-sec-head">
-          <h2 class="v2-sec-title">有口皆碑</h2>
-          <div class="v2-sec-en">Great Reputation</div>
-          <p class="v2-sec-desc">從陪讀戰場變成有成就感的對話，聽聽家長與孩子的真實心聲</p>
+          <h2 class="v2-sec-title">有口皆碑・學員榮譽榜</h2>
+          <div class="v2-sec-en">Great Reputation &amp; Honor Roll</div>
+          <p class="v2-sec-desc">家長的真實對話回饋，與孩子一張張考取的檢定肯定</p>
         </div>
 
-        <div class="v2-rep-grid">
-          <!-- 左卡：國小家長 -->
-          <article class="v2-rep-card">
-            <div>
-              <div class="v2-rep-top">
-                <span class="v2-rep-shift">三催四請 ➔ 主動玩九宮格</span>
-              </div>
+        <!-- 雙活頁切換鈕 -->
+        <div class="v2-rep-tabs" role="tablist" aria-label="口碑與榮譽榜切換">
+          <button type="button" class="v2-rep-tab active" role="tab" aria-selected="true" data-rep-tab="feedback">
+            家長真實回饋（LINE 截圖）
+          </button>
+          <button type="button" class="v2-rep-tab" role="tab" aria-selected="false" data-rep-tab="honor">
+            學員榮譽榜（GEPT 認證）
+          </button>
+        </div>
 
-              <!-- 仿真 LINE 手機截圖視窗 -->
-              <div class="v2-line-mock" aria-label="LINE 對話截圖示意">
-                <div class="v2-line-header">
-                  <span class="v2-line-back">‹</span>
-                  <span class="v2-line-title"><span class="v2-mask">林媽媽（小五）</span></span>
-                  <span class="v2-line-tools">≡</span>
+        <!-- 活頁一：家長真實回饋（真實截圖框＋紅框放大摘錄） -->
+        <div id="rep-panel-feedback" class="v2-rep-panel active" role="tabpanel">
+          <div class="v2-rep-grid">
+            <!-- 左卡：國小家長 -->
+            <article class="v2-rep-card">
+              <div>
+                <div class="v2-rep-top">
+                  <span class="v2-rep-shift">三催四請 ➔ 主動玩九宮格</span>
                 </div>
-                <div class="v2-line-body">
-                  <div class="v2-line-row me v2-line-blur" aria-hidden="true">
-                    <span class="v2-line-meta">已讀<br>21:14</span>
-                    <div class="v2-line-bubble green">這週成語水庫的熟練度已經到 85% 囉！</div>
-                  </div>
-                  <div class="v2-line-row other v2-line-focus">
-                    <span class="v2-line-ava" aria-hidden="true"></span>
-                    <div class="v2-line-bubble white">
-                      以前叫他背成語總是愁眉苦臉，今天居然自己玩九宮格還跑來跟我講典故！
-                    </div>
-                    <span class="v2-line-meta">21:18</span>
-                  </div>
-                  <div class="v2-line-row me v2-line-blur" aria-hidden="true">
-                    <span class="v2-line-meta">已讀<br>21:19</span>
-                    <div class="v2-line-bubble green">孩子自己有成就感就會越學越順～</div>
+
+                <!-- 真實 LINE 截圖置入區（請放入 assets/images/rep-line-1.jpg） -->
+                <div class="v2-rep-shot" data-shot-label="點擊放大檢視截圖">
+                  <div class="v2-shot-placeholder">
+                    <span class="v2-shot-tag">LINE 真實截圖預留區</span>
+                    <strong>rep-line-1.jpg</strong>
+                    <small>放入截圖後自動顯示原圖（支援點擊放大）</small>
                   </div>
                 </div>
-              </div>
 
-              <!-- 紅框放大摘錄文字 -->
-              <div class="v2-rep-zoom">
-                <span class="v2-zoom-badge">紅框重點摘錄</span>
-                <p>「以前叫他背成語總是愁眉苦臉，用了成語數位之後，今天居然自己玩九宮格還跑來跟我講典故，最近寫作文也真的用得出來！」</p>
-              </div>
-            </div>
-
-            <div class="v2-rep-author">
-              <div class="v2-rep-person">
-                <div class="v2-rep-avatar">林</div>
-                <div>
-                  <div class="v2-rep-name">林媽媽</div>
-                  <div class="v2-rep-role">國小五年級家長・成語數位</div>
-                </div>
-              </div>
-              <div class="v2-rep-stars" aria-label="五星評價">★★★★★</div>
-            </div>
-          </article>
-
-          <!-- 中卡（微上浮焦點）：國中家長 -->
-          <article class="v2-rep-card featured">
-            <div>
-              <div class="v2-rep-top">
-                <span class="v2-rep-shift">下班緊盯 ➔ 每天自主 15 分鐘</span>
-              </div>
-
-              <!-- 仿真 LINE 手機截圖視窗 -->
-              <div class="v2-line-mock" aria-label="LINE 對話截圖示意">
-                <div class="v2-line-header">
-                  <span class="v2-line-back">‹</span>
-                  <span class="v2-line-title"><span class="v2-mask">陳爸爸（國一）</span></span>
-                  <span class="v2-line-tools">≡</span>
-                </div>
-                <div class="v2-line-body">
-                  <div class="v2-line-row me v2-line-blur" aria-hidden="true">
-                    <span class="v2-line-meta">已讀<br>20:41</span>
-                    <div class="v2-line-bubble green">請問弟弟這週使用 GEPT 初級還習慣嗎？</div>
-                  </div>
-                  <div class="v2-line-row other v2-line-focus">
-                    <span class="v2-line-ava" aria-hidden="true"></span>
-                    <div class="v2-line-bubble white">
-                      錯題解析很清楚，孩子每天自己練 15 分鐘，親子關係輕鬆很多。
-                    </div>
-                    <span class="v2-line-meta">20:45</span>
-                  </div>
-                  <div class="v2-line-row me v2-line-blur" aria-hidden="true">
-                    <span class="v2-line-meta">已讀<br>20:47</span>
-                    <div class="v2-line-bubble green">太棒了！有問題隨時再LINE我們喔</div>
-                  </div>
+                <!-- 紅框放大摘錄文字 -->
+                <div class="v2-rep-zoom">
+                  <span class="v2-zoom-badge">紅框重點摘錄</span>
+                  <p>「以前叫他背成語總是愁眉苦臉，用了成語數位之後，今天居然自己玩九宮格還跑來跟我講典故，最近寫作文也真的用得出來！」</p>
                 </div>
               </div>
 
-              <!-- 紅框放大摘錄文字 -->
-              <div class="v2-rep-zoom">
-                <span class="v2-zoom-badge">紅框重點摘錄</span>
-                <p>「GEPT 初級的錯題解析很清楚，孩子每天自己練 15 分鐘，我下班只要看一下學習紀錄就好，親子關係真的輕鬆很多。」</p>
-              </div>
-            </div>
-
-            <div class="v2-rep-author">
-              <div class="v2-rep-person">
-                <div class="v2-rep-avatar">陳</div>
-                <div>
-                  <div class="v2-rep-name">陳爸爸</div>
-                  <div class="v2-rep-role">國中一年級家長・GEPT 初級</div>
-                </div>
-              </div>
-              <div class="v2-rep-stars" aria-label="五星評價">★★★★★</div>
-            </div>
-          </article>
-
-          <!-- 右卡：學生本人 -->
-          <article class="v2-rep-card">
-            <div>
-              <div class="v2-rep-top">
-                <span class="v2-rep-shift">害怕小考 ➔ 搶著破關抽卡牌</span>
-              </div>
-
-              <!-- 仿真 LINE 手機截圖視窗 -->
-              <div class="v2-line-mock" aria-label="LINE 對話截圖示意">
-                <div class="v2-line-header">
-                  <span class="v2-line-back">‹</span>
-                  <span class="v2-line-title"><span class="v2-mask">宥希同學（小六）</span></span>
-                  <span class="v2-line-tools">≡</span>
-                </div>
-                <div class="v2-line-body">
-                  <div class="v2-line-row me v2-line-blur" aria-hidden="true">
-                    <span class="v2-line-meta">已讀<br>17:26</span>
-                    <div class="v2-line-bubble green">恭喜連續七天破關！這次抽到哪張卡？</div>
-                  </div>
-                  <div class="v2-line-row other v2-line-focus">
-                    <span class="v2-line-ava" aria-hidden="true"></span>
-                    <div class="v2-line-bubble white">
-                      答錯會用白話教我怎麼想，抽到新卡牌超有成就感，小考更有信心了！
-                    </div>
-                    <span class="v2-line-meta">17:30</span>
-                  </div>
-                  <div class="v2-line-row me v2-line-blur" aria-hidden="true">
-                    <span class="v2-line-meta">已讀<br>17:31</span>
-                    <div class="v2-line-bubble green">繼續加油！下次挑戰共學小組對戰吧</div>
+              <div class="v2-rep-author">
+                <div class="v2-rep-person">
+                  <div class="v2-rep-avatar">林</div>
+                  <div>
+                    <div class="v2-rep-name">林媽媽</div>
+                    <div class="v2-rep-role">國小五年級家長・成語數位</div>
                   </div>
                 </div>
+                <div class="v2-rep-stars" aria-label="五星評價">★★★★★</div>
               </div>
+            </article>
 
-              <!-- 紅框放大摘錄文字 -->
-              <div class="v2-rep-zoom">
-                <span class="v2-zoom-badge">紅框重點摘錄</span>
-                <p>「答錯不會只給一個大叉叉，而是用白話教我怎麼想！抽到新卡牌的時候超有成就感，現在英文和國語小考我都更有信心了！」</p>
-              </div>
-            </div>
+            <!-- 中卡（微上浮焦點）：國中家長 -->
+            <article class="v2-rep-card featured">
+              <div>
+                <div class="v2-rep-top">
+                  <span class="v2-rep-shift">下班緊盯 ➔ 每天自主 15 分鐘</span>
+                </div>
 
-            <div class="v2-rep-author">
-              <div class="v2-rep-person">
-                <div class="v2-rep-avatar">宥</div>
-                <div>
-                  <div class="v2-rep-name">宥希同學</div>
-                  <div class="v2-rep-role">國小六年級學員・雙系統使用者</div>
+                <!-- 真實 LINE 截圖置入區（請放入 assets/images/rep-line-2.jpg） -->
+                <div class="v2-rep-shot" data-shot-label="點擊放大檢視截圖">
+                  <div class="v2-shot-placeholder">
+                    <span class="v2-shot-tag">LINE 真實截圖預留區</span>
+                    <strong>rep-line-2.jpg</strong>
+                    <small>放入截圖後自動顯示原圖（支援點擊放大）</small>
+                  </div>
+                </div>
+
+                <!-- 紅框放大摘錄文字 -->
+                <div class="v2-rep-zoom">
+                  <span class="v2-zoom-badge">紅框重點摘錄</span>
+                  <p>「GEPT 初級的錯題解析很清楚，孩子每天自己練 15 分鐘，我下班只要看一下學習紀錄就好，親子關係真的輕鬆很多。」</p>
                 </div>
               </div>
-              <div class="v2-rep-stars" aria-label="五星評價">★★★★★</div>
-            </div>
-          </article>
+
+              <div class="v2-rep-author">
+                <div class="v2-rep-person">
+                  <div class="v2-rep-avatar">陳</div>
+                  <div>
+                    <div class="v2-rep-name">陳爸爸</div>
+                    <div class="v2-rep-role">國中一年級家長・GEPT 初級</div>
+                  </div>
+                </div>
+                <div class="v2-rep-stars" aria-label="五星評價">★★★★★</div>
+              </div>
+            </article>
+
+            <!-- 右卡：學生本人 -->
+            <article class="v2-rep-card">
+              <div>
+                <div class="v2-rep-top">
+                  <span class="v2-rep-shift">害怕小考 ➔ 搶著破關抽卡牌</span>
+                </div>
+
+                <!-- 真實 LINE 截圖置入區（請放入 assets/images/rep-line-3.jpg） -->
+                <div class="v2-rep-shot" data-shot-label="點擊放大檢視截圖">
+                  <div class="v2-shot-placeholder">
+                    <span class="v2-shot-tag">LINE 真實截圖預留區</span>
+                    <strong>rep-line-3.jpg</strong>
+                    <small>放入截圖後自動顯示原圖（支援點擊放大）</small>
+                  </div>
+                </div>
+
+                <!-- 紅框放大摘錄文字 -->
+                <div class="v2-rep-zoom">
+                  <span class="v2-zoom-badge">紅框重點摘錄</span>
+                  <p>「答錯不會只給一個大叉叉，而是用白話教我怎麼想！抽到新卡牌的時候超有成就感，現在英文和國語小考我都更有信心了！」</p>
+                </div>
+              </div>
+
+              <div class="v2-rep-author">
+                <div class="v2-rep-person">
+                  <div class="v2-rep-avatar">宥</div>
+                  <div>
+                    <div class="v2-rep-name">宥希同學</div>
+                    <div class="v2-rep-role">國小六年級學員・雙系統使用者</div>
+                  </div>
+                </div>
+                <div class="v2-rep-stars" aria-label="五星評價">★★★★★</div>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- 活頁二：學員榮譽榜（GEPT 證書 / 成績單掃描） -->
+        <div id="rep-panel-honor" class="v2-rep-panel" role="tabpanel" hidden>
+          <div class="v2-honor-grid">
+            <article class="v2-honor-card">
+              <div class="v2-cert-frame">
+                <div class="v2-cert-placeholder">
+                  <span class="v2-cert-seal">PASS</span>
+                  <strong>honor-cert-1.jpg</strong>
+                  <small>GEPT 通過證明掃描預留區</small>
+                </div>
+              </div>
+              <div class="v2-cert-info">
+                <span class="v2-cert-badge">GEPT 初級・初試通過</span>
+                <h3>陳○宇 同學（國一）</h3>
+                <p>每天自主練習 15 分鐘單字水庫，搭配聽力題庫順利通過初試。</p>
+              </div>
+            </article>
+
+            <article class="v2-honor-card featured">
+              <div class="v2-cert-frame">
+                <div class="v2-cert-placeholder">
+                  <span class="v2-cert-seal">CERTIFIED</span>
+                  <strong>honor-cert-2.jpg</strong>
+                  <small>GEPT 正式證書掃描預留區</small>
+                </div>
+              </div>
+              <div class="v2-cert-info">
+                <span class="v2-cert-badge">GEPT 初級・複試通過取證</span>
+                <h3>林○廷 同學（小六）</h3>
+                <p>國小畢業前完成初級聽說讀寫四項測驗，正式取得全民英檢證書。</p>
+              </div>
+            </article>
+
+            <article class="v2-honor-card">
+              <div class="v2-cert-frame">
+                <div class="v2-cert-placeholder">
+                  <span class="v2-cert-seal">AWARD</span>
+                  <strong>honor-cert-3.jpg</strong>
+                  <small>競賽獎狀／成績單掃描預留區</small>
+                </div>
+              </div>
+              <div class="v2-cert-info">
+                <span class="v2-cert-badge">國語文競賽・成語組優等</span>
+                <h3>張○希 同學（小六）</h3>
+                <p>透過典故與九宮格實戰累積語感，代表班級參賽獲得優等佳績。</p>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- 圖片放大檢視 Lightbox -->
+        <div id="v2Lightbox" class="v2-lightbox" hidden aria-modal="true" role="dialog">
+          <button type="button" class="v2-lightbox-close" aria-label="關閉預覽">✕</button>
+          <img id="v2LightboxImg" src="" alt="放大檢視" />
         </div>
       </div>
     </section>
@@ -514,6 +532,6 @@
   <a href="#top" class="v2-top-btn" aria-label="回到頂部">TOP</a>
 
   <script src="news-data.js"></script>
-  <script src="main.js?v=20261229d"></script>
+  <script src="main.js?v=20261229j"></script>
 </body>
 </html>
