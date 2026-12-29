@@ -484,6 +484,20 @@ button { font-family: inherit; cursor: pointer; }
 /* ==========================================================================
    2. 智柏教育五大特色（中心放射狀排版）
    ========================================================================== */
+.v2-features-section {
+  background-color: var(--cypress-dark);
+  color: #F7F5EE;
+  border-top: 1px solid rgba(247, 245, 238, 0.12);
+}
+
+.v2-features-section .v2-sec-title {
+  color: #F7F5EE;
+}
+
+.v2-features-section .v2-sec-en {
+  color: #DF8A5D;
+}
+
 .v2-features-interactive {
   position: relative;
 }
@@ -511,8 +525,8 @@ button { font-family: inherit; cursor: pointer; }
   position: absolute;
   inset: 0;
   border-radius: 50%;
-  background: radial-gradient(circle, #F7F5EE 0%, #EFECE1 100%);
-  border: 1px solid rgba(221, 216, 203, 0.75);
+  background: radial-gradient(circle, #214839 0%, #1D4033 100%);
+  border: 1px solid rgba(247, 245, 238, 0.14);
   transition: transform 0.4s ease, background 0.4s ease;
 }
 
@@ -520,7 +534,8 @@ button { font-family: inherit; cursor: pointer; }
   position: absolute;
   inset: 68px;
   border-radius: 50%;
-  background: radial-gradient(circle, #E5ECE8 0%, #DAE5DE 100%);
+  background: radial-gradient(circle, #2B5B49 0%, #244E3E 100%);
+  border: 1px solid rgba(247, 245, 238, 0.18);
   transition: transform 0.4s ease, background 0.4s ease;
 }
 
@@ -529,7 +544,7 @@ button { font-family: inherit; cursor: pointer; }
   inset: -24px;
   width: calc(100% + 48px);
   height: calc(100% + 48px);
-  opacity: 0.72;
+  opacity: 0.55;
 }
 
 .v2-features-interactive.has-active .v2-ring-outer {
@@ -624,13 +639,14 @@ button { font-family: inherit; cursor: pointer; }
   border-radius: 50%;
   background-color: var(--cypress);
   color: #fff;
+  border: 2px solid rgba(247, 245, 238, 0.5);
   overflow: hidden;
   display: flex;
   align-items: center;
   justify-content: center;
   flex-shrink: 0;
-  box-shadow: 0 6px 16px rgba(35, 75, 60, 0.18);
-  transition: background-color 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.28);
+  transition: background-color 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
 }
 
 .v2-circle-icon img {
@@ -643,14 +659,14 @@ button { font-family: inherit; cursor: pointer; }
 .v2-feature-item h3 {
   font-size: 1.05rem;
   font-weight: 800;
-  color: var(--cypress);
+  color: #F7F5EE;
   margin-bottom: 4px;
   transition: color 0.25s ease;
 }
 
 .v2-feature-item p {
   font-size: 0.85rem;
-  color: var(--ink-muted);
+  color: rgba(247, 245, 238, 0.78);
   line-height: 1.55;
 }
 
@@ -665,12 +681,13 @@ button { font-family: inherit; cursor: pointer; }
 
 .v2-feature-item.is-active .v2-circle-icon {
   background-color: var(--terracotta);
+  border-color: #DF8A5D;
   transform: scale(1.08);
-  box-shadow: 0 0 0 6px rgba(183, 101, 59, 0.18);
+  box-shadow: 0 0 0 6px rgba(223, 138, 93, 0.24);
 }
 
 .v2-feature-item.is-active h3 {
-  color: var(--terracotta);
+  color: #DF8A5D;
 }
 
 /* 側邊浮動亮點說明卡（不擋住中央女學生） */
