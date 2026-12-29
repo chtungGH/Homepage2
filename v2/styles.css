@@ -978,6 +978,9 @@ button { font-family: inherit; cursor: pointer; }
    ========================================================================== */
 #reputation.v2-section {
   padding: 56px 0 64px;
+  background:
+    linear-gradient(180deg, rgba(247, 245, 238, 0.62) 0%, rgba(247, 245, 238, 0.42) 100%),
+    url('../assets/images/v2-rep-bg.jpg') center bottom / cover no-repeat;
 }
 
 #reputation .v2-sec-head {
