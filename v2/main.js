@@ -241,6 +241,17 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
+  // 3b. 家長回饋卡片：手機/點擊切換展開白底對比面板
+  const repItems = document.querySelectorAll('.v2-rep-item');
+  repItems.forEach((item) => {
+    item.addEventListener('click', (e) => {
+      if (e.target.closest('img')) return;
+      const wasOpen = item.classList.contains('is-open');
+      repItems.forEach((el) => el.classList.remove('is-open'));
+      if (!wasOpen) item.classList.add('is-open');
+    });
+  });
+
   const lightbox = document.getElementById('v2Lightbox');
   const lightboxImg = document.getElementById('v2LightboxImg');
   const closeLightbox = () => {
