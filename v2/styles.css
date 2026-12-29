@@ -1251,7 +1251,6 @@ button { font-family: inherit; cursor: pointer; }
   cursor: pointer;
 }
 
-.v2-rep-item:hover,
 .v2-rep-item:focus-within,
 .v2-rep-item.is-open {
   transform: translateY(-4px);
@@ -1342,12 +1341,17 @@ button { font-family: inherit; cursor: pointer; }
   transition: max-height 0.38s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.28s ease, padding 0.32s ease;
 }
 
-.v2-rep-item:hover .v2-rep-reveal,
 .v2-rep-item:focus-within .v2-rep-reveal,
 .v2-rep-item.is-open .v2-rep-reveal {
   max-height: 360px;
   opacity: 1;
   padding: 16px 18px 18px;
+}
+
+@media (min-width: 961px) {
+  #reputation.rep-engaged #rep-panel-feedback {
+    min-height: 410px;
+  }
 }
 
 .v2-rep-reveal-inner {

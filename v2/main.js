@@ -241,15 +241,39 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
-  // 3b. 家長回饋卡片：手機/點擊切換展開白底對比面板
+  // 3b. 家長回饋卡片：滑入展開後維持高度不縮回，離開 #reputation 區塊才收合
+  const repSection = document.getElementById('reputation');
   const repItems = document.querySelectorAll('.v2-rep-item');
+
+  const openRepItem = (targetItem) => {
+    repItems.forEach((el) => el.classList.toggle('is-open', el === targetItem));
+    repSection?.classList.add('rep-engaged');
+  };
+
+  const resetRepItems = () => {
+    repItems.forEach((el) => el.classList.remove('is-open'));
+    repSection?.classList.remove('rep-engaged');
+  };
+
   repItems.forEach((item) => {
+    item.addEventListener('mouseenter', () => {
+      if (window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
+        openRepItem(item);
+      }
+    });
     item.addEventListener('click', (e) => {
       if (e.target.closest('img')) return;
       const wasOpen = item.classList.contains('is-open');
-      repItems.forEach((el) => el.classList.remove('is-open'));
-      if (!wasOpen) item.classList.add('is-open');
+      if (wasOpen) {
+        item.classList.remove('is-open');
+      } else {
+        openRepItem(item);
+      }
     });
+  });
+
+  repSection?.addEventListener('mouseleave', () => {
+    resetRepItems();
   });
 
   const lightbox = document.getElementById('v2Lightbox');
