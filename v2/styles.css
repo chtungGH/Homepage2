@@ -974,13 +974,21 @@ button { font-family: inherit; cursor: pointer; }
 }
 
 /* ==========================================================================
-   6. 有口皆碑＆學員榮譽榜（雙活頁切換＋真實截圖置入區＋紅框放大摘錄）
+   6. 有口皆碑＆學員榮譽榜（雙活頁切換＋左側作者＋真實截圖置入區＋紅框放大摘錄）
    ========================================================================== */
+#reputation.v2-section {
+  padding: 56px 0 64px;
+}
+
+#reputation .v2-sec-head {
+  margin-bottom: 20px;
+}
+
 .v2-rep-tabs {
   display: flex;
   justify-content: center;
   gap: 12px;
-  margin-bottom: 28px;
+  margin-bottom: 24px;
   flex-wrap: wrap;
 }
 
@@ -1017,12 +1025,12 @@ button { font-family: inherit; cursor: pointer; }
 /* 真實 LINE 截圖置入框 */
 .v2-rep-shot {
   position: relative;
-  border-radius: 10px;
+  border-radius: 8px;
   overflow: hidden;
   border: 1px solid rgba(35, 75, 60, 0.18);
   background: #EDF2EC;
-  margin-bottom: 14px;
-  aspect-ratio: 16 / 10;
+  margin-bottom: 10px;
+  height: 112px;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -1116,7 +1124,7 @@ button { font-family: inherit; cursor: pointer; }
 }
 
 .v2-cert-frame {
-  aspect-ratio: 4 / 3;
+  height: 170px;
   border-radius: 8px;
   overflow: hidden;
   border: 1px solid rgba(35, 75, 60, 0.18);
@@ -1214,9 +1222,9 @@ button { font-family: inherit; cursor: pointer; }
 .v2-rep-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 24px;
+  gap: 20px;
   align-items: stretch;
-  margin-top: 22px;
+  margin-top: 14px;
 }
 
 .v2-rep-card {
@@ -1224,12 +1232,30 @@ button { font-family: inherit; cursor: pointer; }
   border: 1px solid var(--border);
   border-top: 3px solid var(--cypress);
   border-radius: var(--radius);
-  padding: 20px 20px 18px;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
+  padding: 16px;
+  display: grid;
+  grid-template-columns: 82px 1fr;
+  gap: 14px;
+  align-items: stretch;
   box-shadow: 0 8px 24px rgba(25, 55, 44, 0.06);
   transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.v2-rep-side {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 6px;
+  padding-right: 12px;
+  border-right: 1px dashed var(--border);
+}
+
+.v2-rep-main {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
 }
 
 .v2-rep-card:hover {
@@ -1238,32 +1264,32 @@ button { font-family: inherit; cursor: pointer; }
 }
 
 .v2-rep-card.featured {
-  transform: translateY(-14px);
+  transform: translateY(-10px);
   border-top: 4px solid var(--terracotta);
   box-shadow: 0 16px 38px rgba(25, 55, 44, 0.12);
 }
 
 .v2-rep-card.featured:hover {
-  transform: translateY(-18px);
+  transform: translateY(-14px);
   box-shadow: 0 20px 42px rgba(25, 55, 44, 0.15);
 }
 
 .v2-rep-top {
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  margin-bottom: 12px;
+  justify-content: flex-start;
+  margin-bottom: 8px;
 }
 
 .v2-rep-shift {
   display: inline-block;
-  font-size: 0.77rem;
+  font-size: 0.72rem;
   font-weight: 800;
   color: var(--terracotta);
   background: rgba(183, 101, 59, 0.1);
   border: 1px solid rgba(183, 101, 59, 0.25);
   border-radius: 999px;
-  padding: 4px 12px;
+  padding: 2px 10px;
   line-height: 1.4;
 }
 
@@ -1396,17 +1422,17 @@ button { font-family: inherit; cursor: pointer; }
   border: 1px solid rgba(217, 48, 37, 0.22);
   border-left: 4px solid #D93025;
   border-radius: 6px;
-  padding: 12px 14px;
-  margin-bottom: 16px;
+  padding: 9px 11px;
+  margin-bottom: 0;
 }
 
 .v2-rep-zoom::before {
   content: '';
   position: absolute;
-  top: -7px;
-  left: 26px;
-  width: 12px;
-  height: 12px;
+  top: -6px;
+  left: 20px;
+  width: 10px;
+  height: 10px;
   background: #FAF8F2;
   border-left: 1px solid rgba(217, 48, 37, 0.22);
   border-top: 1px solid rgba(217, 48, 37, 0.22);
@@ -1415,17 +1441,17 @@ button { font-family: inherit; cursor: pointer; }
 
 .v2-zoom-badge {
   display: inline-block;
-  font-size: 0.68rem;
+  font-size: 0.66rem;
   font-weight: 800;
   color: #D93025;
   letter-spacing: 0.04em;
-  margin-bottom: 4px;
+  margin-bottom: 2px;
 }
 
 .v2-rep-zoom p {
-  font-size: 0.96rem;
+  font-size: 0.84rem;
   font-weight: 600;
-  line-height: 1.7;
+  line-height: 1.55;
   color: var(--ink);
   margin: 0;
 }
