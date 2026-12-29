@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>智柏數位教育 Smart Cypress Digital Education｜入口網站原型版</title>
+  <meta name="description" content="智柏數位教育入口網站原型版（參考 chsn.com.tw 版型架構），整合最新消息、五大教育特色、互動式數位課程總覽、記憶與共學里程碑與聯絡資訊。" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=20261229d" />
+</head>
+<body id="top">
+
+  <!-- 頂部藍色漸層導覽列 -->
+  <header class="v2-navbar">
+    <div class="container v2-navbar-inner">
+      <a href="#top" class="v2-brand" aria-label="智柏數位教育首頁">
+        <img src="../assets/images/brand-logo-wide-dark.jpg" alt="智柏數位教育 SmartCypress Digital Education" />
+      </a>
+
+      <nav id="v2NavLinks" class="v2-nav-links" aria-label="入口網站導覽">
+        <a href="#top">首頁</a>
+        <a href="#news">最新消息</a>
+        <a href="#features">教育特色</a>
+        <a href="#curriculum">課程總覽</a>
+        <a href="#reputation">口碑見證</a>
+        <a href="#contact">聯絡我們</a>
+      </nav>
+
+      <div class="v2-nav-social">
+        <a href="https://line.me/R/ti/p/@787ubyzm" target="_blank" rel="noopener noreferrer" class="v2-btn-primary">開始學習</a>
+        <a href="../index.html" class="v2-back-v1">← 原溫暖版</a>
+        <button id="v2MobileBtn" type="button" class="v2-mobile-btn" aria-label="開啟選單">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero 全版主視覺 + 斜切底部 -->
+    <section class="v2-hero">
+      <div class="v2-hero-bg" aria-hidden="true"></div>
+      <div class="container v2-hero-content">
+        <div class="v2-hero-eyebrow">Best Digital Education</div>
+        <h1 class="v2-hero-en">FOR YOUR <span>CHILDREN</span></h1>
+        <div class="v2-hero-title">智柏 數位教育</div>
+        <div class="v2-hero-sub">科技啟發潛能・溫暖陪伴成長</div>
+      </div>
+
+      <!-- 設計規範配色斜切：陶土橘 #B7653B ＋ 暖米白 #F7F5EE -->
+      <svg class="v2-hero-wedge" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true">
+        <polygon points="0,34 720,76 1440,22 1440,80 0,80" fill="#B7653B" />
+        <polygon points="0,54 720,78 1440,42 1440,80 0,80" fill="#F7F5EE" />
+      </svg>
+    </section>
+
+    <!-- 1. 最新消息（無框圖卡＋Hover「了解更多」＋5 則左右輪播） -->
+    <section id="news" class="v2-section v2-news-section">
+      <div class="container">
+        <div class="v2-sec-head">
+          <h2 class="v2-sec-title">最新消息</h2>
+          <div class="v2-sec-en" style="margin-bottom: 0;">Latest News</div>
+        </div>
+
+        <div class="v2-news-carousel">
+          <button id="v2PrevNews" type="button" class="v2-arrow-btn" aria-label="上一則消息">‹</button>
+          <div class="v2-news-viewport">
+            <div id="v2NewsTrack" class="v2-news-track"></div>
+          </div>
+          <button id="v2NextNews" type="button" class="v2-arrow-btn" aria-label="下一則消息">›</button>
+        </div>
+
+        <div style="text-align:center;">
+          <a href="news.html" class="v2-btn-secondary">查看更多</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. 智柏教育五大特色（中心放射狀互動星盤） -->
+    <section id="features" class="v2-section" style="background-color: var(--bg-white); border-top: 1px solid var(--border);">
+      <div class="container v2-features-interactive" id="v2FeaturesInteractive">
+        <div class="v2-sec-head">
+          <h2 class="v2-sec-title">智柏教育特色</h2>
+          <div class="v2-sec-en">Education Features</div>
+          <p class="v2-sec-desc">滑過或點擊任一項特色，查看核心亮點</p>
+        </div>
+
+        <div class="v2-radial-stage" id="v2RadialStage">
+          <!-- 中央雙層同心圓漸層 + 手繪知識底紋（半徑 230px 外圓） -->
+          <div class="v2-concentric-bg" aria-hidden="true">
+            <div class="v2-ring-outer"></div>
+            <div class="v2-ring-inner"></div>
+            <svg class="v2-doodle-layer" viewBox="0 0 500 500" fill="none" stroke="#234B3C" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.22">
+              <path d="M90 120 C105 112, 120 112, 130 120 L130 150 C120 142, 105 142, 90 150 Z" />
+              <path d="M170 120 C155 112, 140 112, 130 120 L130 150 C140 142, 155 142, 170 150 Z" />
+              <ellipse cx="385" cy="115" rx="26" ry="10" transform="rotate(30 385 115)" />
+              <ellipse cx="385" cy="115" rx="26" ry="10" transform="rotate(-30 385 115)" />
+              <circle cx="385" cy="115" r="3.5" fill="#234B3C" />
+              <text x="330" y="74" font-size="14" font-weight="700" fill="#234B3C" stroke="none" transform="rotate(-12 330 74)">A+</text>
+              <text x="64" y="290" font-size="13" font-weight="700" fill="#234B3C" stroke="none" transform="rotate(-10 64 290)">E=mc²</text>
+              <rect x="85" y="345" width="32" height="32" rx="3" transform="rotate(-14 85 345)" />
+              <text x="92" y="366" font-size="15" font-weight="800" fill="#234B3C" stroke="none" transform="rotate(-14 92 366)">文</text>
+              <path d="M395 325 L380 370 M395 325 L410 370 M386 352 L404 352" />
+              <text x="355" y="405" font-size="13" font-weight="700" fill="#234B3C" stroke="none" transform="rotate(8 355 405)">H₂O</text>
+            </svg>
+          </div>
+
+          <!-- 中央放大女學生（永遠保持清晰，不被說明卡遮擋） -->
+          <div class="v2-radial-center">
+            <div class="v2-hub-ring">
+              <img src="../assets/images/v2-student-cutout.png" alt="智柏數位教育學員微笑學習" />
+            </div>
+          </div>
+
+          <!-- 五個圓圈精準落在同心圓外緣半徑 230px -->
+          <div class="v2-feature-item pos-tl" data-feature-idx="0" tabindex="0">
+            <div class="v2-circle-icon" aria-hidden="true">🧠</div>
+            <div class="v2-feature-text">
+              <h3>萊特納系統 科學記憶</h3>
+              <p>20 題動態水庫搭配間隔重複，熟練往後退、錯題高頻強化，不再硬背 2,000 個卻忘光。</p>
+            </div>
+          </div>
+
+          <div class="v2-feature-item pos-bl" data-feature-idx="1" tabindex="0">
+            <div class="v2-circle-icon" aria-hidden="true">📖</div>
+            <div class="v2-feature-text">
+              <h3>白話好懂 一路用到高中</h3>
+              <p>中班以上就能懂的白話解釋，長大還能一鍵切換引經據典與情境例句，真正理解會應用。</p>
+            </div>
+          </div>
+
+          <div class="v2-feature-item pos-tr" data-feature-idx="2" tabindex="0">
+            <div class="v2-circle-icon" aria-hidden="true">🎯</div>
+            <div class="v2-feature-text">
+              <h3>客製化題庫 精準應考</h3>
+              <p>支援平時打底、考前衝刺與老師指定題庫，搭配「清零淘汰模式」鎖定月考範圍複習。</p>
+            </div>
+          </div>
+
+          <div class="v2-feature-item pos-br" data-feature-idx="3" tabindex="0">
+            <div class="v2-circle-icon" aria-hidden="true">🤝</div>
+            <div class="v2-feature-text">
+              <h3>呼朋引伴 共學小組</h3>
+              <p>同學好友組隊打卡互相鼓勵，在正向同儕氛圍中養成每天主動學習的好習慣。</p>
+            </div>
+          </div>
+
+          <div class="v2-feature-item pos-bc" data-feature-idx="4" tabindex="0">
+            <div class="v2-circle-icon" aria-hidden="true">🃏</div>
+            <div class="v2-feature-text">
+              <h3>線上對戰遊戲與卡牌收集</h3>
+              <p>九宮格連線、即時知識對戰與抽卡牌圖鑑，大幅提高學習黏著度與主動性！</p>
+            </div>
+          </div>
+
+          <!-- 側邊浮動亮點說明卡（動態定位於被選中圓圈外側，不遮擋女學生） -->
+          <div class="v2-feature-callout" id="v2FeatureCallout" aria-live="polite">
+            <span class="v2-callout-tag" id="v2CalloutTag">特色 01</span>
+            <div class="v2-callout-stat" id="v2CalloutStat">20 題</div>
+            <p class="v2-callout-desc" id="v2CalloutDesc">滾動水庫 × 間隔重複</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. 課程總覽（全版雙欄互動拼貼展示） -->
+    <section id="curriculum" class="v2-curriculum">
+      <!-- 左側主視覺大圖與說明 -->
+      <div id="v2CurrShowcase" class="v2-curr-showcase">
+        <div class="v2-curr-overlay">
+          <h3 id="v2CurrTitle">成語數位學習系統</h3>
+          <p id="v2CurrDesc">導入萊特納系統與 20 題滾動水庫，結合白話解釋、九宮格連線與抽卡牌收集。</p>
+          <a id="v2CurrBtn" href="../courses.html" class="v2-btn-primary" style="background-color: var(--terracotta); border-color: var(--terracotta);">查看成語數位課程</a>
+        </div>
+      </div>
+
+      <!-- 右側藍底標題＋6 個切換方塊 -->
+      <div class="v2-curr-right">
+        <div class="v2-curr-intro">
+          <span>Our Curriculum</span>
+          <h2>數位課程總覽</h2>
+          <p>點擊下方方塊切換預覽智柏各項數位學習產品與免費互動工具</p>
+        </div>
+
+        <div class="v2-curr-mosaic">
+          <button type="button" class="v2-tile active" style="background-image:url('../assets/images/v2-curr-idiom.jpg');">
+            <span>成語數位<br>學習系統</span>
+          </button>
+          <button type="button" class="v2-tile" style="background-image:url('../assets/images/hero-learning.jpg');">
+            <span>GEPT<br>全民英檢初級</span>
+          </button>
+          <button type="button" class="v2-tile" style="background-image:url('../assets/images/banner.jpg');">
+            <span>24 節氣<br>探索樂園</span>
+          </button>
+          <button type="button" class="v2-tile" style="background-image:url('../assets/images/about-rus.jpg');">
+            <span>互動式<br>元素週期表</span>
+          </button>
+          <button type="button" class="v2-tile" style="background-image:url('../assets/images/about-lds.jpg');">
+            <span>英語動詞<br>三態記憶</span>
+          </button>
+          <button type="button" class="v2-tile" style="background-image:url('../assets/images/about-rds.jpg');">
+            <span>K-12 數理社<br>（籌備中）</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. 學習步驟與核心架構（彩色方塊時間軸） -->
+    <section class="v2-section">
+      <div class="container">
+        <div class="v2-sec-head">
+          <h2 class="v2-sec-title">為什麼孩子能主動學習？</h2>
+          <div class="v2-sec-en">Scientific Learning Flow</div>
+          <p class="v2-sec-desc">用科學方法取代高壓填鴨，為孩子的學習留出「安全係數」</p>
+        </div>
+
+        <div class="v2-timeline">
+          <div class="v2-mile">
+            <div class="v2-mile-cube" style="background:linear-gradient(135deg,#2563eb,#1d4ed8);">01</div>
+            <div class="v2-mile-stat">20 題</div>
+            <p>每次定量滾動水庫<br>不超載、不中途而廢</p>
+          </div>
+          <div class="v2-mile">
+            <div class="v2-mile-cube" style="background:linear-gradient(135deg,#f59e0b,#d97706);">02</div>
+            <div class="v2-mile-stat">白話解析</div>
+            <p>中班以上就能看懂<br>一路切換至高中典故</p>
+          </div>
+          <div class="v2-mile">
+            <div class="v2-mile-cube" style="background:linear-gradient(135deg,#0d9488,#0f766e);">03</div>
+            <div class="v2-mile-stat">10 組</div>
+            <p>考前自訂專屬題庫<br>清零淘汰精準複習</p>
+          </div>
+          <div class="v2-mile">
+            <div class="v2-mile-cube" style="background:linear-gradient(135deg,#e11d48,#be123c);">04</div>
+            <div class="v2-mile-stat">雙裝置</div>
+            <p>雲端記錄熟練度與錯題<br>手機平板無縫銜接</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. 辦學承諾與六大安心保證（斜切深藍橫幅） -->
+    <section class="v2-honor-banner">
+      <div class="container">
+        <div class="v2-sec-en" style="color:#DF8A5D;">Our Promise</div>
+        <h2 style="font-size:clamp(1.8rem,3.5vw,2.4rem); font-weight:900; margin-bottom:10px;">
+          辦學用心・家長安心的六大保證
+        </h2>
+        <p style="max-width:640px; margin:0 auto 22px; color:rgba(247,245,238,0.88);">
+          科技成為溫柔的橋樑，讓孩子敢於犯錯、慢慢想通，也讓父母重新找回站在同一陣線的默契
+        </p>
+        <a href="../about.html" class="v2-btn-secondary">閱讀創辦人的話</a>
+
+        <div class="v2-honor-badges">
+          <div class="v2-honor-badge">
+            <div class="v2-honor-circle">免裝 App</div>
+            <span>網頁直接開啟</span>
+          </div>
+          <div class="v2-honor-badge">
+            <div class="v2-honor-circle">不扣款</div>
+            <span>絕不自動續訂</span>
+          </div>
+          <div class="v2-honor-badge">
+            <div class="v2-honor-circle">低個資</div>
+            <span>保護隱私安全</span>
+          </div>
+          <div class="v2-honor-badge">
+            <div class="v2-honor-circle">先試用</div>
+            <span>喜歡再購買</span>
+          </div>
+          <div class="v2-honor-badge">
+            <div class="v2-honor-circle">108 課綱</div>
+            <span>緊扣素養趨勢</span>
+          </div>
+          <div class="v2-honor-badge">
+            <div class="v2-honor-circle">跨裝置</div>
+            <span>雲端即時同步</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. 有口皆碑（家長見證輪播） -->
+    <section id="reputation" class="v2-section">
+      <div class="container">
+        <div class="v2-sec-head">
+          <h2 class="v2-sec-title">有口皆碑</h2>
+          <div class="v2-sec-en">Great Reputation</div>
+          <p class="v2-sec-desc">聽聽真實使用過的家長與孩子，如何從寫作業的戰場變成有成就感的對話</p>
+        </div>
+
+        <div class="v2-carousel">
+          <button id="v2PrevQuote" type="button" class="v2-arrow-btn" aria-label="上一則見證">‹</button>
+          <div class="v2-quote-box">
+            <div id="v2QuoteAvatar" class="v2-quote-avatar">林</div>
+            <p id="v2QuoteText" class="v2-quote-text"></p>
+            <div id="v2QuoteAuthor" class="v2-quote-author"></div>
+          </div>
+          <button id="v2NextQuote" type="button" class="v2-arrow-btn" aria-label="下一則見證">›</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. 聯絡我們（雙欄＋QR Code＋明亮質感底圖） -->
+    <section id="contact" class="v2-section v2-contact-section">
+      <div class="container v2-contact-grid">
+        <div class="v2-contact-visual">
+          <img src="../assets/images/line-qr.png" alt="智柏數位教育 LINE 官方帳號 @787ubyzm QR Code" />
+          <div style="font-weight:900; color:var(--cypress); font-size:1.05rem;">掃碼加入官方 LINE（@787ubyzm）</div>
+          <p style="font-size:0.86rem; color:var(--ink-muted); margin-top:4px;">由專人為您說明課程與試用體驗</p>
+        </div>
+
+        <div>
+          <h2 style="font-size:clamp(1.6rem,3vw,2.1rem); font-weight:900; color:var(--cypress); margin-bottom:6px;">
+            立即與我們聯絡，體驗智柏數位學習
+          </h2>
+          <div style="font-size:1rem; font-weight:800; color:var(--terracotta); margin-bottom:14px;">
+            發現學習的樂趣，創造親子共好的成長節奏
+          </div>
+          <p style="color:var(--ink-muted); font-size:0.95rem;">
+            歡迎填寫線上預約表單（資料直達內部紀錄），或直接加入官方 LINE 與我們一對一對話。
+          </p>
+
+          <div class="v2-contact-rows">
+            <div class="v2-contact-row">
+              <div class="v2-circle-icon">💬</div>
+              <div>
+                <div style="font-size:0.8rem; color:var(--ink-muted); font-weight:700;">LINE 官方帳號</div>
+                <a href="https://line.me/R/ti/p/@787ubyzm" target="_blank" rel="noopener noreferrer" style="font-weight:800; color:var(--cypress);">@787ubyzm（點此加入好友）</a>
+              </div>
+            </div>
+            <div class="v2-contact-row">
+              <div class="v2-circle-icon">✉️</div>
+              <div>
+                <div style="font-size:0.8rem; color:var(--ink-muted); font-weight:700;">聯絡信箱</div>
+                <div style="font-weight:800; color:var(--ink);">robertung.edu@gmail.com</div>
+              </div>
+            </div>
+          </div>
+
+          <div style="margin-top: 24px; display:flex; flex-wrap:wrap; gap:12px;">
+            <a href="../contact.html#booking" class="v2-btn-primary">前往線上預約表單</a>
+            <a href="../faq.html" class="v2-btn-secondary">查看常見問題 FAQ</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 漸層 Footer -->
+  <footer class="v2-footer">
+    <div class="container">
+      <div class="v2-footer-grid">
+        <div>
+          <h4>關於智柏</h4>
+          <ul>
+            <li><a href="../about.html">創辦人的話</a></li>
+            <li><a href="#features">五大教育特色</a></li>
+            <li><a href="../index.html">溫暖版官方網站</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>數位課程</h4>
+          <ul>
+            <li><a href="../courses.html">成語數位學習系統</a></li>
+            <li><a href="../courses.html">GEPT 全民英檢初級</a></li>
+            <li><a href="../Poster01.html" target="_blank" rel="noopener noreferrer">成語海報企劃</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>免費資源</h4>
+          <ul>
+            <li><a href="https://chtunggh.github.io/Misc/24SolarTerms.html" target="_blank" rel="noopener noreferrer">24 節氣探索樂園</a></li>
+            <li><a href="https://chtunggh.github.io/boshen-study2/periodic_table.html" target="_blank" rel="noopener noreferrer">互動式元素週期表</a></li>
+            <li><a href="../courses.html">英語動詞三態記憶</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>服務支援</h4>
+          <ul>
+            <li><a href="../faq.html">常見問題 FAQ</a></li>
+            <li><a href="../contact.html#booking">線上預約體驗</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 style="color:var(--orange-accent);">FOLLOW US</h4>
+          <p style="font-size:0.86rem; margin-bottom:12px;">Smart Cypress Digital Education<br>LINE：@787ubyzm</p>
+          <div style="display:flex; gap:10px;">
+            <a href="https://line.me/R/ti/p/@787ubyzm" target="_blank" rel="noopener noreferrer" class="v2-social-circle">LINE</a>
+          </div>
+        </div>
+      </div>
+      <div class="v2-footer-bottom">
+        © 2026 智柏數位教育 Smart Cypress Digital Education. All Rights Reserved.
+      </div>
+    </div>
+  </footer>
+
+  <a href="#top" class="v2-top-btn" aria-label="回到頂部">TOP</a>
+
+  <script src="news-data.js"></script>
+  <script src="main.js?v=20261229c"></script>
+</body>
+</html>

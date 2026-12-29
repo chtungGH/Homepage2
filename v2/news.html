@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>所有最新消息｜智柏數位教育 SmartCypress Digital Education</title>
+  <meta name="description" content="智柏數位教育所有最新消息、數位學習工具公告與家長教育專欄。" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body id="top">
+
+  <header class="v2-navbar">
+    <div class="container v2-navbar-inner">
+      <a href="index.html" class="v2-brand" aria-label="智柏數位教育首頁">
+        <img src="../assets/images/brand-logo-wide-dark.jpg" alt="智柏數位教育 SmartCypress Digital Education" />
+      </a>
+
+      <nav id="v2NavLinks" class="v2-nav-links" aria-label="入口網站導覽">
+        <a href="index.html">首頁</a>
+        <a href="news.html">最新消息</a>
+        <a href="index.html#features">教育特色</a>
+        <a href="index.html#curriculum">課程總覽</a>
+        <a href="index.html#reputation">口碑見證</a>
+        <a href="index.html#contact">聯絡我們</a>
+      </nav>
+
+      <div class="v2-nav-social">
+        <a href="https://line.me/R/ti/p/@787ubyzm" target="_blank" rel="noopener noreferrer" class="v2-btn-primary">開始學習</a>
+        <a href="../index.html" class="v2-back-v1">← 原溫暖版</a>
+        <button id="v2MobileBtn" type="button" class="v2-mobile-btn" aria-label="開啟選單">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="v2-section" style="padding: 56px 0 36px; border-bottom: 1px solid var(--border); background-color: var(--bg-white);">
+      <div class="container" style="text-align: center;">
+        <div class="v2-sec-en">Latest News</div>
+        <h1 class="v2-sec-title" style="font-size: clamp(1.9rem, 3.5vw, 2.5rem);">所有最新消息與專欄</h1>
+        <p class="v2-sec-desc">完整收錄智柏數位教育的最新課程公告、免費互動工具與親子共學文章</p>
+      </div>
+    </section>
+
+    <section class="v2-section">
+      <div class="container">
+        <!-- 由 v2/main.js 從 v2/news-data.js 動態渲染全部 8 則最新消息 -->
+        <div id="v2NewsAllGrid" class="v2-news-grid-all"></div>
+
+        <div style="text-align:center; margin-top: 48px;">
+          <a href="index.html#news" class="v2-btn-secondary">← 返回入口網站首頁</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="v2-footer">
+    <div class="container">
+      <div class="v2-footer-grid">
+        <div>
+          <h4>關於智柏</h4>
+          <ul>
+            <li><a href="../about.html">創辦人的話</a></li>
+            <li><a href="index.html#features">五大教育特色</a></li>
+            <li><a href="../index.html">溫暖版官方網站</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>數位課程</h4>
+          <ul>
+            <li><a href="../courses.html">成語數位學習系統</a></li>
+            <li><a href="../courses.html">GEPT 全民英檢初級</a></li>
+            <li><a href="../Poster01.html" target="_blank" rel="noopener noreferrer">成語海報企劃</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>免費資源</h4>
+          <ul>
+            <li><a href="https://chtunggh.github.io/Misc/24SolarTerms.html" target="_blank" rel="noopener noreferrer">24 節氣探索樂園</a></li>
+            <li><a href="https://chtunggh.github.io/boshen-study2/periodic_table.html" target="_blank" rel="noopener noreferrer">互動式元素週期表</a></li>
+            <li><a href="../courses.html">英語動詞三態記憶</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>服務支援</h4>
+          <ul>
+            <li><a href="../faq.html">常見問題 FAQ</a></li>
+            <li><a href="../contact.html#booking">線上預約體驗</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 style="color:var(--terracotta);">FOLLOW US</h4>
+          <p style="font-size:0.86rem; margin-bottom:12px;">SmartCypress Digital Education<br>LINE：@787ubyzm</p>
+          <a href="https://line.me/R/ti/p/@787ubyzm" target="_blank" rel="noopener noreferrer" class="v2-btn-primary" style="padding:8px 16px; font-size:0.84rem;">加入 LINE 好友</a>
+        </div>
+      </div>
+      <div class="v2-footer-bottom">
+        © 2026 智柏數位教育 SmartCypress Digital Education. All Rights Reserved.
+      </div>
+    </div>
+  </footer>
+
+  <script src="news-data.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
