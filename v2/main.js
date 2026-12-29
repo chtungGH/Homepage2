@@ -78,10 +78,10 @@ document.addEventListener('DOMContentLoaded', () => {
   // 1-C. 智柏教育五大特色：焦點連動 + 側邊浮動亮點說明卡（不遮擋中央女學生）
   const featureHighlights = [
     { tag: '特色 01・科學記憶', stat: '20 題滾動水庫', desc: '間隔重複追蹤，熟練往後退、錯題高頻強化', pos: 'left: 36px; top: -22px;' },
-    { tag: '特色 02・白話理解', stat: '中班 → 高中', desc: '一鍵切換白話與引經據典，真正看懂並應用', pos: 'left: 36px; top: 442px;' },
-    { tag: '特色 03・精準應考', stat: '10 組自訂題庫', desc: '考前鎖定月考範圍，清零淘汰不浪費時間', pos: 'right: 36px; top: -22px;' },
+    { tag: '特色 02・精準應考', stat: '10 組自訂題庫', desc: '考前鎖定月考範圍，清零淘汰不浪費時間', pos: 'left: 36px; top: 442px;' },
+    { tag: '特色 03・遊戲動力', stat: '九宮格 × 卡牌', desc: '線上即時對戰與抽卡圖鑑，提高黏著度與主動性', pos: 'right: 36px; top: -22px;' },
     { tag: '特色 04・同儕陪伴', stat: '好友組隊打卡', desc: '呼朋引伴互相鼓勵，養成主動學習好習慣', pos: 'right: 36px; top: 442px;' },
-    { tag: '特色 05・遊戲動力', stat: '九宮格 × 卡牌', desc: '線上即時對戰與抽卡圖鑑，提高黏著度與主動性', pos: 'left: calc(50% + 205px); top: 445px;' }
+    { tag: '特色 05・安心使用', stat: '低個資・跨裝置', desc: '免裝 App 網頁即用、絕不自動扣款、雙裝置同步', pos: 'left: calc(50% + 205px); top: 445px;' }
   ];
 
   const featuresWrap = document.getElementById('v2FeaturesInteractive');
