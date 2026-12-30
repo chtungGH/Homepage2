@@ -136,51 +136,49 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   });
 
-  // 2. 課程總覽：右側方塊切換左側大圖展示 (仿 chsn.com.tw)
+  // 2. 數位學習產品總覽：右側方塊切換左側大圖展示
   const curriculumData = [
     {
-      title: '成語數位學習系統',
+      title: '成語文豪學院',
       desc: '導入萊特納系統（Leitner System）與 20 題滾動水庫，結合白話解釋、九宮格連線與抽卡牌收集，讓國語文學習像玩遊戲一樣有趣。',
       link: '../courses.html',
-      btnText: '查看成語數位課程',
-      bg: '../assets/images/v2-curr-idiom.jpg'
+      btnText: '進入成語文豪學院',
+      bg: '../assets/images/v2-curr-idiom-academy.jpg'
     },
     {
-      title: 'GEPT 全民英檢初級',
+      title: 'GEPT 初級培訓中心',
       desc: '聽、說、讀、寫四大題型分階訓練，搭配初級高頻字彙與即時錯題解析，幫助國小高年級與國中孩子穩健通過初級檢定。',
       link: '../courses.html',
-      btnText: '查看 GEPT 初級課程',
-      bg: '../assets/images/hero-learning.jpg'
+      btnText: '查看 GEPT 初級培訓',
+      bg: '../assets/images/v2-curr-gept-elem.jpg'
     },
     {
-      title: '24 節氣探索樂園（免費）',
-      desc: '互動四季大圓盤與中英雙語圖鑑，收錄 24 節氣氣候、美食與台灣農諺，並附 30 題互動大挑戰與錯題重練。',
-      link: 'https://chtunggh.github.io/Misc/24SolarTerms.html',
-      btnText: '立即開啟 24 節氣工具',
-      external: true,
-      bg: '../assets/images/banner.jpg'
-    },
-    {
-      title: '互動式元素週期表（免費）',
-      desc: '完整收錄 118 種元素，支援 10 大分類色彩區分、0 K–6000 K 即時溫度模擬物質三態，以及詳盡物化性質與電子組態查詢。',
-      link: 'https://chtunggh.github.io/boshen-study2/periodic_table.html',
-      btnText: '立即開啟週期表工具',
-      external: true,
-      bg: '../assets/images/about-rus.jpg'
-    },
-    {
-      title: '英語動詞三態記憶（免費）',
-      desc: '整理國中與 GEPT 初級必考不規則動詞三態變化，透過 AAA / ABA / ABB / ABC 規律分組取代死背。',
+      title: 'GEPT 中級培訓中心',
+      desc: '進階閱讀理解、長篇聽力與文法字彙實戰演練，系統化補強應考弱點，協助學員向全民英檢中級穩步邁進（籌備上線中）。',
       link: '../contact.html#booking',
-      btnText: '預約索取體驗',
-      bg: '../assets/images/about-lds.jpg'
+      btnText: '預約上線通知',
+      bg: '../assets/images/v2-curr-gept-inter.jpg'
     },
     {
-      title: 'K-12 數理・社會（籌備中）',
-      desc: '未來將陸續推出數學、理化、社會數位輔助模組，以及 GEPT 中級／中高級與劍橋兒童英語認證，歡迎預約上線通知。',
+      title: '劍橋 Movers 練習館',
+      desc: '對應劍橋兒童英語認證 Movers 級數，透過情境圖文與互動題型建立英語語感，讓國小學員輕鬆銜接國際檢定（籌備上線中）。',
       link: '../contact.html#booking',
-      btnText: '預約新課上線通知',
-      bg: '../assets/images/about-rds.jpg'
+      btnText: '預約上線通知',
+      bg: '../assets/images/v2-curr-movers.jpg'
+    },
+    {
+      title: '劍橋 Flyers 練習館',
+      desc: '對應劍橋兒童英語認證 Flyers 級數，強化跨段落閱讀與生活情境溝通表達，為國中英語與進階檢定打下紮實基礎（籌備上線中）。',
+      link: '../contact.html#booking',
+      btnText: '預約上線通知',
+      bg: '../assets/images/v2-curr-flyers.jpg'
+    },
+    {
+      title: '免費學習資源館',
+      desc: '收錄「24 節氣探索樂園」、「互動式元素週期表」與「英語動詞三態記憶」等免費互動網頁工具，開瀏覽器即可直接探索學習。',
+      link: '../courses.html#free-resources',
+      btnText: '前往免費學習資源',
+      bg: '../assets/images/v2-curr-free.jpg'
     }
   ];
 
