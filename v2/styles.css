@@ -837,24 +837,25 @@ button { font-family: inherit; cursor: pointer; }
   content: '';
   position: absolute;
   inset: 0;
-  background: rgba(247, 245, 238, 0.62);
+  background: rgba(247, 245, 238, 0.76);
   transition: background-color 0.25s ease;
 }
 
 .v2-tile:hover::before {
-  background: rgba(214, 168, 140, 0.52);
+  background: rgba(218, 174, 148, 0.62);
 }
 
 .v2-tile-pill {
   position: relative;
   z-index: 1;
   display: inline-block;
-  background: rgba(25, 55, 44, 0.9);
+  width: min(100%, 184px);
+  background: rgba(25, 55, 44, 0.92);
   color: #FFFFFF;
   font-weight: 800;
-  font-size: 0.95rem;
+  font-size: 0.94rem;
   line-height: 1.35;
-  padding: 9px 15px;
+  padding: 9px 10px;
   border-radius: 10px;
   box-shadow: 0 6px 16px rgba(0, 0, 0, 0.22);
   transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
