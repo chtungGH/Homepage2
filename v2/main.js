@@ -136,49 +136,49 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   });
 
-  // 2. 數位學習產品總覽：右側方塊切換左側大圖展示
+  // 2. 數位學習產品總覽：右側方塊切換左側說明（維持左側原照片不動）
   const curriculumData = [
     {
       title: '成語文豪學院',
       desc: '導入萊特納系統（Leitner System）與 20 題滾動水庫，結合白話解釋、九宮格連線與抽卡牌收集，讓國語文學習像玩遊戲一樣有趣。',
       link: '../courses.html',
       btnText: '進入成語文豪學院',
-      bg: '../assets/images/v2-curr-idiom-academy.jpg'
+      bg: '../assets/images/v2-curr-idiom.jpg'
     },
     {
-      title: 'GEPT 初級培訓中心',
+      title: '英語啟航學院｜GEPT 全民英檢初級',
       desc: '聽、說、讀、寫四大題型分階訓練，搭配初級高頻字彙與即時錯題解析，幫助國小高年級與國中孩子穩健通過初級檢定。',
       link: '../courses.html',
-      btnText: '查看 GEPT 初級培訓',
-      bg: '../assets/images/v2-curr-gept-elem.jpg'
+      btnText: '進入英語啟航學院',
+      bg: '../assets/images/v2-curr-idiom.jpg'
     },
     {
-      title: 'GEPT 中級培訓中心',
+      title: '英語進階學院｜GEPT 全民英檢中級',
       desc: '進階閱讀理解、長篇聽力與文法字彙實戰演練，系統化補強應考弱點，協助學員向全民英檢中級穩步邁進（籌備上線中）。',
       link: '../contact.html#booking',
       btnText: '預約上線通知',
-      bg: '../assets/images/v2-curr-gept-inter.jpg'
+      bg: '../assets/images/v2-curr-idiom.jpg'
     },
     {
-      title: '劍橋 Movers 練習館',
+      title: '劍橋英語探險家｜Cambridge A1 Movers',
       desc: '對應劍橋兒童英語認證 Movers 級數，透過情境圖文與互動題型建立英語語感，讓國小學員輕鬆銜接國際檢定（籌備上線中）。',
       link: '../contact.html#booking',
       btnText: '預約上線通知',
-      bg: '../assets/images/v2-curr-movers.jpg'
+      bg: '../assets/images/v2-curr-idiom.jpg'
     },
     {
-      title: '劍橋 Flyers 練習館',
+      title: '劍橋英語飛行家｜Cambridge A2 Flyers',
       desc: '對應劍橋兒童英語認證 Flyers 級數，強化跨段落閱讀與生活情境溝通表達，為國中英語與進階檢定打下紮實基礎（籌備上線中）。',
       link: '../contact.html#booking',
       btnText: '預約上線通知',
-      bg: '../assets/images/v2-curr-flyers.jpg'
+      bg: '../assets/images/v2-curr-idiom.jpg'
     },
     {
-      title: '免費學習資源館',
+      title: '智柏知識探索館｜免費學習資源',
       desc: '收錄「24 節氣探索樂園」、「互動式元素週期表」與「英語動詞三態記憶」等免費互動網頁工具，開瀏覽器即可直接探索學習。',
       link: '../courses.html#free-resources',
-      btnText: '前往免費學習資源',
-      bg: '../assets/images/v2-curr-free.jpg'
+      btnText: '前往智柏知識探索館',
+      bg: '../assets/images/v2-curr-idiom.jpg'
     }
   ];
 
