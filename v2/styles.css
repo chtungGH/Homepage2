@@ -834,7 +834,15 @@ button { font-family: inherit; cursor: pointer; }
 }
 
 .v2-tile::before {
-  display: none;
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: rgba(247, 245, 238, 0.38);
+  transition: background-color 0.25s ease;
+}
+
+.v2-tile:hover::before {
+  background: rgba(183, 101, 59, 0.32);
 }
 
 .v2-tile-pill {
