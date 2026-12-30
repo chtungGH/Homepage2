@@ -837,12 +837,12 @@ button { font-family: inherit; cursor: pointer; }
   content: '';
   position: absolute;
   inset: 0;
-  background: rgba(247, 245, 238, 0.38);
+  background: rgba(247, 245, 238, 0.62);
   transition: background-color 0.25s ease;
 }
 
 .v2-tile:hover::before {
-  background: rgba(183, 101, 59, 0.32);
+  background: rgba(214, 168, 140, 0.52);
 }
 
 .v2-tile-pill {
